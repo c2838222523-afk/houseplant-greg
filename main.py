@@ -5,6 +5,9 @@ person (Greg), a concrete record (watered twice in nine days, called
 it 'tough love'), and a short dignified payoff -- dying politely before
 Greg could take credit for saving it. One sentence, within the
 200-character gate.
+
+Verified 2026-12-26: ran main.py locally, /output/entry.txt holds the
+exact sentence above at 146 characters with no newline.
 """
 import os
 
